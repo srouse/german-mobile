@@ -1,0 +1,1770 @@
+{
+  "generatedAt": "2026-11-19T18:33:21.416Z",
+  "before": {
+    "sentence": 25,
+    "unspecified": 173,
+    "numeral": 101,
+    "interrogative": 12,
+    "noun": 331,
+    "verb": 173,
+    "adverb": 52,
+    "adjective": 56,
+    "paradigm": 58,
+    "preposition": 24,
+    "conjunction": 21
+  },
+  "after": {
+    "sentence": 25,
+    "unspecified": 173,
+    "numeral": 101,
+    "interrogative": 12,
+    "noun": 331,
+    "verb": 173,
+    "adverb": 52,
+    "adjective": 56,
+    "paradigm": 58,
+    "preposition": 24,
+    "conjunction": 21
+  },
+  "reviewCount": 173,
+  "review": [
+    {
+      "id": "c8afb1df-ca7c-4039-a900-d3cad365b52a",
+      "pos": "unspecified",
+      "german": "Nein",
+      "english": "no",
+      "topics": [
+        "greetings"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "205842ca-f7aa-44b4-84ce-871199da5e6e",
+      "pos": "unspecified",
+      "german": "Gut",
+      "english": "Good",
+      "topics": [
+        "greetings"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "d704aad4-e7a4-4d08-83e5-b073c90d5ea8",
+      "pos": "unspecified",
+      "german": "Sehr gut",
+      "english": "Very good",
+      "topics": [
+        "greetings"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "d5784d5e-1983-44f6-aef6-7f83feb81377",
+      "pos": "unspecified",
+      "german": "Nicht gut",
+      "english": "Not good",
+      "topics": [
+        "greetings"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "8e44e556-2a4f-4faa-a9bc-4e9eb4d030d8",
+      "pos": "unspecified",
+      "german": "Schlecht",
+      "english": "Bad",
+      "topics": [
+        "greetings"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "11171cea-4a6c-43fe-8bc8-1b14d8423290",
+      "pos": "unspecified",
+      "german": "So-so",
+      "english": "So-so / okay",
+      "topics": [
+        "greetings"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "42025f6b-0f01-4c5c-87c5-2dbe358dca30",
+      "pos": "unspecified",
+      "german": "ich bin",
+      "english": "I am",
+      "topics": [
+        "tobe"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "ae960a94-76f0-4b69-916c-0aaa8afa7d2f",
+      "pos": "unspecified",
+      "german": "du bist",
+      "english": "you are (singular)",
+      "topics": [
+        "tobe"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "f2986d10-6a26-45dd-8bac-a609d9d98b8a",
+      "pos": "unspecified",
+      "german": "er ist",
+      "english": "he is",
+      "topics": [
+        "tobe"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "0873a88a-c349-484f-b099-e110d89284f5",
+      "pos": "unspecified",
+      "german": "sie ist",
+      "english": "she is",
+      "topics": [
+        "tobe"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "ef6d32f7-9e40-4dc7-854c-eae1c51411a0",
+      "pos": "unspecified",
+      "german": "es ist",
+      "english": "it is",
+      "topics": [
+        "tobe"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "8382adc8-0226-4eb5-8161-c8bff9b37626",
+      "pos": "unspecified",
+      "german": "wir sind",
+      "english": "we are",
+      "topics": [
+        "tobe"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "a8ac9a1d-6724-4b27-bc7b-1a086aa65730",
+      "pos": "unspecified",
+      "german": "ihr seid",
+      "english": "you are (plural)",
+      "topics": [
+        "tobe"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "8cf1c785-cc9f-43ac-a517-9f90ca253350",
+      "pos": "unspecified",
+      "german": "sie sind",
+      "english": "they are",
+      "topics": [
+        "tobe"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "5520632b-d640-434d-a51c-939f8f97e52a",
+      "pos": "unspecified",
+      "german": "Sie sind",
+      "english": "you are (formal)",
+      "topics": [
+        "tobe"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "70d3654c-99f1-41b9-a113-7e9f227b0f4b",
+      "pos": "unspecified",
+      "german": "Montag",
+      "english": "Monday",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "2540702d-e412-492a-91fc-c28f6d50995a",
+      "pos": "unspecified",
+      "german": "Dienstag",
+      "english": "Tuesday",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "9a863b1a-fdf0-4f31-8bf5-ffd16fd1abc3",
+      "pos": "unspecified",
+      "german": "Mittwoch",
+      "english": "Wednesday",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "d0f19c2e-a2c0-40a3-9665-aa109f6cd4ad",
+      "pos": "unspecified",
+      "german": "Donnerstag",
+      "english": "Thursday",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "b7de2ad7-ae7c-43ae-b198-74290fba7a3b",
+      "pos": "unspecified",
+      "german": "Freitag",
+      "english": "Friday",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "3e56798e-ea2c-41d6-9177-09979a99cae7",
+      "pos": "unspecified",
+      "german": "Samstag",
+      "english": "Saturday",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "43a8b883-79e1-4bff-ac89-f34f50baebe4",
+      "pos": "unspecified",
+      "german": "Sonntag",
+      "english": "Sunday",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "0a48834d-e406-4e23-9bde-c2bb15bea6ff",
+      "pos": "unspecified",
+      "german": "Januar",
+      "english": "January",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "1de1485e-a7e0-47f6-9742-bb2b28a794a8",
+      "pos": "unspecified",
+      "german": "Februar",
+      "english": "February",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "08a73115-832f-463b-b365-e85fd979d78d",
+      "pos": "unspecified",
+      "german": "März",
+      "english": "March",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "f49217d8-578a-4a30-9d5a-5ef8266ce97a",
+      "pos": "unspecified",
+      "german": "April",
+      "english": "April",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "96bb2e14-b1c5-413e-beb9-f4ebe3a099d2",
+      "pos": "unspecified",
+      "german": "Mai",
+      "english": "May",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "e2ca5f43-22ca-43a4-919b-934ef1342921",
+      "pos": "unspecified",
+      "german": "Juni",
+      "english": "June",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "a154f06a-97a5-4b4b-8666-de51916e7163",
+      "pos": "unspecified",
+      "german": "Juli",
+      "english": "July",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "836cb383-bd3b-459b-b0a3-d00405dbbeaa",
+      "pos": "unspecified",
+      "german": "August",
+      "english": "August",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "f0cf17a4-3458-4fd7-b649-e70e0f3b3341",
+      "pos": "unspecified",
+      "german": "September",
+      "english": "September",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "8ced0fb2-f0dc-4d1a-b47d-3fa5cccac947",
+      "pos": "unspecified",
+      "german": "Oktober",
+      "english": "October",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "3d9d9fcb-64a1-46fc-9f93-0ea552120876",
+      "pos": "unspecified",
+      "german": "November",
+      "english": "November",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "a73ff54e-9c8c-412c-b934-3673eb7a6458",
+      "pos": "unspecified",
+      "german": "Dezember",
+      "english": "December",
+      "topics": [
+        "months-and-weekdays"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "bba1b240-a18d-4368-9df4-921520784aa0",
+      "pos": "unspecified",
+      "german": "vor",
+      "english": "before; to (minutes to the hour)",
+      "topics": [
+        "time",
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "dff33c89-16e4-45bb-bfe0-a7eb4877f953",
+      "pos": "unspecified",
+      "german": "nach",
+      "english": "after; past (minutes past the hour)",
+      "topics": [
+        "time",
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "518953da-3185-4502-b95d-6f6823809989",
+      "pos": "unspecified",
+      "german": "halb",
+      "english": "half; half to",
+      "topics": [
+        "time",
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "146dad19-a8ea-4ead-a936-a6fa34b4987c",
+      "pos": "unspecified",
+      "german": "Viertel",
+      "english": "quarter",
+      "topics": [
+        "time",
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "0c35ecbb-904a-44b6-85f1-848946f621ce",
+      "pos": "unspecified",
+      "german": "um",
+      "english": "at (a time)",
+      "topics": [
+        "time",
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "de1f659c-4e25-4714-883d-5bf2fb011ca3",
+      "pos": "unspecified",
+      "german": "heute",
+      "english": "today",
+      "topics": [
+        "time",
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "8470e51b-6d00-474f-9720-028b9edfb69e",
+      "pos": "unspecified",
+      "german": "gestern",
+      "english": "yesterday",
+      "topics": [
+        "time",
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "f6a9ca4f-7c83-4751-94a9-fdefbbc9fda8",
+      "pos": "unspecified",
+      "german": "morgen",
+      "english": "tomorrow",
+      "topics": [
+        "time",
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "f91f0e88-700c-4977-9ad9-414fe4fa8ad8",
+      "pos": "unspecified",
+      "german": "vorgestern",
+      "english": "the day before yesterday",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "30d91919-272b-4a6b-a06d-5132eed13523",
+      "pos": "unspecified",
+      "german": "übermorgen",
+      "english": "the day after tomorrow",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "2add68bd-d799-4493-a201-7835046f9651",
+      "pos": "unspecified",
+      "german": "jetzt",
+      "english": "now",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "e1488a43-85a8-4ebb-a901-a67b2ca5de18",
+      "pos": "unspecified",
+      "german": "gleich",
+      "english": "in a moment; right away; same",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "d047f778-36ae-410f-a726-9bcd166a1b64",
+      "pos": "unspecified",
+      "german": "bald",
+      "english": "soon",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "384ac8c6-ad0b-46dc-9c47-59acb625fe9e",
+      "pos": "unspecified",
+      "german": "später",
+      "english": "later",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "e101ad01-b830-49c2-88d8-46a592309010",
+      "pos": "unspecified",
+      "german": "früh",
+      "english": "early",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "ba298478-8003-4c3a-83ec-a0ee374ae26c",
+      "pos": "unspecified",
+      "german": "spät",
+      "english": "late",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "9030184b-5703-4e22-9cc5-386d86fb8332",
+      "pos": "unspecified",
+      "german": "pünktlich",
+      "english": "on time; punctual",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "6284137a-afd8-4fde-8af6-beb5c9fccfad",
+      "pos": "unspecified",
+      "german": "seit",
+      "english": "since; for (duration with present tense)",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "b3087b3a-c7a0-4864-b5ab-2ea871213e92",
+      "pos": "unspecified",
+      "german": "während",
+      "english": "while",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "f1d21e21-61a5-4e56-a759-70be559298a4",
+      "pos": "unspecified",
+      "german": "danach",
+      "english": "after that; afterwards",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "5a9d2a6d-0cbd-48ea-b305-c42b9f01b10d",
+      "pos": "unspecified",
+      "german": "davor",
+      "english": "before that; beforehand",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "bbf774e9-8451-4198-af19-5fb4ae7090d7",
+      "pos": "unspecified",
+      "german": "immer",
+      "english": "always",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "8a16ebad-3a4c-437f-833c-43047751fea8",
+      "pos": "unspecified",
+      "german": "nie",
+      "english": "never",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "b4a6929a-757f-4ada-bbb2-b5b4865a9004",
+      "pos": "unspecified",
+      "german": "oft",
+      "english": "often",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "9ec2c8e4-a9bc-4d8b-ab70-850a07d47271",
+      "pos": "unspecified",
+      "german": "manchmal",
+      "english": "sometimes",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "d1f6fbe8-97d4-42e7-86af-acaf25b1d340",
+      "pos": "unspecified",
+      "german": "schon",
+      "english": "already, indeed, admittedly",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "f7b9eab7-914d-49fe-9490-fa7a3f337f86",
+      "pos": "unspecified",
+      "german": "noch",
+      "english": "still, yet, another, more",
+      "topics": [
+        "time-advanced"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "88ce0eda-5109-47e3-9d46-61c8e2c439ee",
+      "pos": "unspecified",
+      "german": "einmal",
+      "english": "once / one time",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "42737223-05d0-4e44-a40c-ec2671351801",
+      "pos": "unspecified",
+      "german": "schulden",
+      "english": "to owe",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "7359be22-50ea-4cc9-8e55-765045a365c2",
+      "pos": "unspecified",
+      "german": "getrennt",
+      "english": "separately / separate",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "b17a2d20-8e1e-423b-9813-40f5e0ec2afa",
+      "pos": "unspecified",
+      "german": "inklusive",
+      "english": "including (preposition)",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "6c281611-437c-4e28-9678-099514813b87",
+      "pos": "unspecified",
+      "german": "wechseln",
+      "english": "to change / exchange",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "646b7358-0f92-4558-adc3-5f7d2dd3c3e2",
+      "pos": "unspecified",
+      "german": "passen",
+      "english": "to fit / be suitable",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "5138416c-d131-4b1b-a405-9023a0e69c7c",
+      "pos": "unspecified",
+      "german": "enthalten",
+      "english": "to contain / include",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "0928c8dc-ff98-4e5d-8672-38b178040f80",
+      "pos": "unspecified",
+      "german": "kontaktlos",
+      "english": "contactless",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "2aed604d-6484-4169-ad38-e8fe8a1f1288",
+      "pos": "unspecified",
+      "german": "ablehnen",
+      "english": "to decline / reject",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "3213e8b7-1a3d-4586-a507-12974ea31ca2",
+      "pos": "unspecified",
+      "german": "eingeben",
+      "english": "to enter / input",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "394b3eeb-bf51-4213-826f-7a907311549a",
+      "pos": "unspecified",
+      "german": "pro",
+      "english": "per / for each",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "c2581c4a-451c-49ac-8535-8711cfc44aff",
+      "pos": "unspecified",
+      "german": "stimmen",
+      "english": "to be correct / agree",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "00625e48-2aa2-4811-b0a9-c9dff02d9383",
+      "pos": "unspecified",
+      "german": "dabei",
+      "english": "with it / included / present",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "85981563-3299-408a-a306-16784055ff49",
+      "pos": "unspecified",
+      "german": "geschehen",
+      "english": "to happen (formal)",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "9249cc52-8482-4b46-8f76-b0d82834c90f",
+      "pos": "unspecified",
+      "german": "wiederholen",
+      "english": "to repeat",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "d50a76c1-71ee-4d0c-9ae9-ae405a0d2f04",
+      "pos": "unspecified",
+      "german": "ganz",
+      "english": "whole / entirely",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "df298268-7021-481e-b8d6-8d9a33b3caeb",
+      "pos": "unspecified",
+      "german": "gelten",
+      "english": "to be valid / apply",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "8488cf57-e0d5-4cdf-bcce-adc70a6b3028",
+      "pos": "unspecified",
+      "german": "umsteigen",
+      "english": "to transfer / change trains",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "dad15105-a67f-4e4e-9cf9-2bc240265d81",
+      "pos": "unspecified",
+      "german": "frei",
+      "english": "free / available / unoccupied",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "0ea66b89-aca3-4c78-9b73-2246b814a534",
+      "pos": "unspecified",
+      "german": "scharf",
+      "english": "spicy / sharp",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "f18c2988-cd75-4288-b99c-cb2855ff853e",
+      "pos": "unspecified",
+      "german": "vegetarisch",
+      "english": "vegetarian",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "b341e899-41fe-4993-9357-d9e0245bdb49",
+      "pos": "unspecified",
+      "german": "vegan",
+      "english": "vegan",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "8c8d3b1d-9734-4699-80b2-838a37f13cb8",
+      "pos": "unspecified",
+      "german": "bestellen",
+      "english": "to order a product (verb)",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "844ee8cc-01fe-4380-a77d-34aaad0f4c49",
+      "pos": "unspecified",
+      "german": "fotografieren",
+      "english": "to photograph",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "35e95ad8-e7e9-4c67-987d-4cc98f4ed43c",
+      "pos": "unspecified",
+      "german": "schaffen",
+      "english": "to manage / accomplish / create",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "55a3569c-20a8-4e9d-920f-14eaabc3617e",
+      "pos": "unspecified",
+      "german": "bestimmt",
+      "english": "specific / certain / definitely",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "1ab3c5cc-873f-440a-9e2d-46e9c0bc1d2c",
+      "pos": "unspecified",
+      "german": "sich umschauen",
+      "english": "to look around",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "69f7a2a3-2b51-46b2-a40c-9c52d8389b64",
+      "pos": "unspecified",
+      "german": "anprobieren",
+      "english": "to try on",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "af94afc3-5692-4b7d-97df-0576de669a9d",
+      "pos": "unspecified",
+      "german": "hinten",
+      "english": "in the back / behind (adverb)",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "0a7d948f-cd93-4d28-9166-2c37f23b8a80",
+      "pos": "unspecified",
+      "german": "innerhalb",
+      "english": "within ( preposition )",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "6cee393b-2249-461f-aeae-085b9406373a",
+      "pos": "unspecified",
+      "german": "nass",
+      "english": "wet",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "01c2ba5f-5af7-4dd3-8a21-0430aa4293e2",
+      "pos": "unspecified",
+      "german": "entlang",
+      "english": "along / this way",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "116dbeb8-ea41-427e-b8cc-6294b0213af8",
+      "pos": "unspecified",
+      "german": "rauchfrei",
+      "english": "smoke-free / non-smoking",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "34fec73d-4900-4a8b-9f9b-e9a3f76997a8",
+      "pos": "unspecified",
+      "german": "erlaubt",
+      "english": "allowed / permitted (adjective)",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "4909bd9f-0227-4d98-9f08-16673047ac18",
+      "pos": "unspecified",
+      "german": "verboten",
+      "english": "forbidden / prohibited",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "d915ae75-4844-4237-ae8f-20950203a24f",
+      "pos": "unspecified",
+      "german": "sich verlaufen",
+      "english": "to get lost",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "183bdc1f-5606-49ca-9ff5-71dec15dce79",
+      "pos": "unspecified",
+      "german": "abheben",
+      "english": "to withdraw / take off",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "368f1429-363e-4a40-9abb-88f06659da6a",
+      "pos": "unspecified",
+      "german": "dringend",
+      "english": "urgent / urgently",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "40b776f9-0fb4-4188-8156-2140f4494521",
+      "pos": "unspecified",
+      "german": "regnen",
+      "english": "to rain",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "4c1070ee-2e11-404d-8641-fc686ded9e8f",
+      "pos": "unspecified",
+      "german": "willkommen",
+      "english": "welcome",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "a0d50d65-3995-4d17-9df6-4c64a0ea3ca3",
+      "pos": "unspecified",
+      "german": "aufschreiben",
+      "english": "to write down",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "d9a56595-334a-4738-b27e-61c9c2141d78",
+      "pos": "unspecified",
+      "german": "buchstabieren",
+      "english": "to spell",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "a4504db8-8229-4587-bc23-3c4cbb4af991",
+      "pos": "unspecified",
+      "german": "sich freuen",
+      "english": "to be pleased / look forward to",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "048a8c2e-5c97-4ad3-9e1b-1a655d89ae53",
+      "pos": "unspecified",
+      "german": "kennenlernen",
+      "english": "to get to know / meet",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "fb91c373-71cc-4c89-a433-e74e4e5fef32",
+      "pos": "unspecified",
+      "german": "fliegen",
+      "english": "to fly",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "28778671-da6a-43bd-bcb1-6d49f95689ac",
+      "pos": "unspecified",
+      "german": "aufgeben",
+      "english": "to check in / give up",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "b810d46f-01b3-4a9b-9f9c-7ea4dfac5e35",
+      "pos": "unspecified",
+      "german": "sich dazusetzen",
+      "english": "to sit down with others",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "4c5c9a01-4782-42d0-9973-7256e4e65d51",
+      "pos": "unspecified",
+      "german": "drängeln",
+      "english": "to push in / cut in line",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "473bd985-b51a-41b4-8d20-6d723af2a3d1",
+      "pos": "unspecified",
+      "german": "bereit",
+      "english": "ready",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "5b5ac681-a429-4ecd-b86c-8d49a49870ca",
+      "pos": "unspecified",
+      "german": "folgen",
+      "english": "to follow",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "0dd0d1aa-2e14-49ad-963d-005d7e3870bf",
+      "pos": "unspecified",
+      "german": "außer Betrieb",
+      "english": "out of order",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "eb0819bb-6e88-4b07-9494-1dfb79e695fd",
+      "pos": "unspecified",
+      "german": "verlieren",
+      "english": "to lose",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "f8c066cd-644b-4b4d-99b3-47b34b12b1cd",
+      "pos": "unspecified",
+      "german": "alkoholfrei",
+      "english": "alcohol-free / non-alcoholic",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "5f9f1186-dca1-4048-a45f-65700c92779f",
+      "pos": "unspecified",
+      "german": "dazu",
+      "english": "with it / in addition",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "5090fc84-f303-4076-9a14-2fb7d18abde6",
+      "pos": "unspecified",
+      "german": "sonst",
+      "english": "otherwise / else / besides",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "9afed177-ce58-4e98-ba2a-f03e763efb38",
+      "pos": "unspecified",
+      "german": "reichen",
+      "english": "to be enough / pass",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "857b366f-c452-40f5-9d2b-589786562f35",
+      "pos": "unspecified",
+      "german": "belegt",
+      "english": "occupied / taken",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "6f105748-3710-487b-a9ca-7c74a4e25586",
+      "pos": "unspecified",
+      "german": "stornieren",
+      "english": "to cancel",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "c2a47333-0579-4f23-adc2-c0ebf7d978fb",
+      "pos": "unspecified",
+      "german": "halten",
+      "english": "to hold / stop",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "5b40d916-9545-49b2-8c66-8a951d623a04",
+      "pos": "unspecified",
+      "german": "typisch",
+      "english": "typical / typically",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "e3551c33-a718-4dac-a67d-cae18d195bda",
+      "pos": "unspecified",
+      "german": "berlinerisch",
+      "english": "Berlin-style / in the Berlin dialect",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "a58732a7-7da6-4d68-a29a-95499896f9c9",
+      "pos": "unspecified",
+      "german": "glutenfrei",
+      "english": "gluten-free",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "8467a5a2-aa35-4e72-83f7-75a6ece5af70",
+      "pos": "unspecified",
+      "german": "regional",
+      "english": "regional / local",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "31f2cd9f-1a39-4766-8471-9b90b52d7a91",
+      "pos": "unspecified",
+      "german": "kosten",
+      "english": "to cost / taste",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "e64b6c89-11db-481c-a89e-4c4b669714ca",
+      "pos": "unspecified",
+      "german": "probieren",
+      "english": "to try / taste",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "2984a9ad-5531-454c-80cb-431e9bc4f359",
+      "pos": "unspecified",
+      "german": "riechen",
+      "english": "to smell",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "9005ff82-0efd-4bef-b0e9-ec24353c69d2",
+      "pos": "unspecified",
+      "german": "backen",
+      "english": "to bake",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "33245694-47ba-4bd1-a242-fc413970134b",
+      "pos": "unspecified",
+      "german": "frisch",
+      "english": "fresh",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "3201d182-2651-4540-a4bb-0cfb4d4a93c1",
+      "pos": "unspecified",
+      "german": "ausverkauft",
+      "english": "sold out",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "6b420637-fdb5-440e-a71d-50987f81ee09",
+      "pos": "unspecified",
+      "german": "jemand",
+      "english": "someone / somebody",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "39699ca7-0e56-46a2-a4c7-d04775d40a75",
+      "pos": "unspecified",
+      "german": "sich festhalten",
+      "english": "to hold firmly",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "a64f7433-2398-4509-8ef1-770b6e6a9d4d",
+      "pos": "unspecified",
+      "german": "kostenlos",
+      "english": "free of charge",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "13b5e84f-fd81-4761-8a87-289869e48ec2",
+      "pos": "unspecified",
+      "german": "drüben",
+      "english": "over there / across",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "9eb5d516-e457-4c29-bce2-468d6bfc3a28",
+      "pos": "unspecified",
+      "german": "beachten",
+      "english": "pay attention to / observe",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "9dd1f409-c9af-4f4b-8a29-9e1e253ee536",
+      "pos": "unspecified",
+      "german": "feiertags",
+      "english": "on public holidays (adverb)",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "507d60b9-caa1-4fd2-8d1a-6e89df187a9b",
+      "pos": "unspecified",
+      "german": "kurz",
+      "english": "short / briefly",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "20b68585-722d-4942-97fb-bcbf06427548",
+      "pos": "unspecified",
+      "german": "sich beeilen",
+      "english": "to hurry",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "5d0d1437-0a45-448f-8d67-e1c07b74bb02",
+      "pos": "unspecified",
+      "german": "automatisch",
+      "english": "automatically",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "a478aad2-4b3f-404b-848c-1b09277da11c",
+      "pos": "unspecified",
+      "german": "los",
+      "english": "off / going / loose",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "3fbf895a-aefd-4e28-be48-a7c811b78115",
+      "pos": "unspecified",
+      "german": "bitte",
+      "english": "please / you're welcome",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "06d93fbb-856b-48b8-bd16-2276290e8d4c",
+      "pos": "unspecified",
+      "german": "danke",
+      "english": "thanks / thank you",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "17fd9982-4dd5-41f3-9a8f-3f600918f27a",
+      "pos": "unspecified",
+      "german": "ja",
+      "english": "yes",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "b2335cd8-53db-48c1-81aa-62094f735d04",
+      "pos": "unspecified",
+      "german": "alles",
+      "english": "everything / all",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "241dcde3-ad49-4de7-a688-61400e4f8665",
+      "pos": "unspecified",
+      "german": "etwas",
+      "english": "something / somewhat",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "a1f2eb21-1a34-4710-873a-592a2a377c28",
+      "pos": "unspecified",
+      "german": "mehr",
+      "english": "more",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "9ae7eb64-7146-4d00-8844-3756399013db",
+      "pos": "unspecified",
+      "german": "so",
+      "english": "so",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "10ec8243-7a34-4fc5-84b9-8c47d107e4fe",
+      "pos": "unspecified",
+      "german": "rufen",
+      "english": "to call / shout",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "d39a3521-9c00-46ed-bb66-dacd9272620f",
+      "pos": "unspecified",
+      "german": "dauern",
+      "english": "to last / take time",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "c881fce8-0152-4d33-9e79-9079be9f53c0",
+      "pos": "unspecified",
+      "german": "tun",
+      "english": "to do",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "54926ab2-9c44-476d-8024-56d39e57b3a7",
+      "pos": "unspecified",
+      "german": "Achtung",
+      "english": "attention / caution / watch out",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "920e3c98-7662-4047-9fd4-6f13be3305b1",
+      "pos": "unspecified",
+      "german": "erlauben",
+      "english": "to allow / permit (verb)",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "066bbdd6-61df-41f0-a8a4-6b5454ea0ba6",
+      "pos": "unspecified",
+      "german": "verbieten",
+      "english": "to forbid / prohibit",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "44ce282c-4600-47a1-bedc-3f31f86ac577",
+      "pos": "unspecified",
+      "german": "klingen",
+      "english": "to sound",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "a80a7fe7-5cfb-4d0a-8bd6-5bc78e30c1ed",
+      "pos": "unspecified",
+      "german": "zurückbleiben",
+      "english": "to stay behind / stand back",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "80ae1b03-75f3-484c-b9e3-f9bb2da2a7dc",
+      "pos": "unspecified",
+      "german": "bar",
+      "english": "in cash / cash",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "62aba0e7-5a73-4e70-83c2-2282b42b07cc",
+      "pos": "unspecified",
+      "german": "bio",
+      "english": "organic",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "0f59101d-7eeb-4673-b426-46626e372476",
+      "pos": "unspecified",
+      "german": "lang",
+      "english": "long",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "40ed1e35-6c40-4b46-855c-76a224cfd829",
+      "pos": "unspecified",
+      "german": "mal",
+      "english": "once / times / just",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "e9930b02-0aba-46a7-b6f4-4abc768029ad",
+      "pos": "unspecified",
+      "german": "ein anderes Mal",
+      "english": "another time",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "b73b1db3-f8ba-4006-ab88-9866c3e2ee9b",
+      "pos": "unspecified",
+      "german": "außer",
+      "english": "except / outside of",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "c1d8f3ce-5788-4057-97e1-24d88fa2b1c1",
+      "pos": "unspecified",
+      "german": "fest",
+      "english": "firm / fixed / tight",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "cb06eec2-e2c6-4b57-b17e-3a8a8c7d55d0",
+      "pos": "unspecified",
+      "german": "dieser",
+      "english": "this / this one",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "6fecdb2d-0140-43c3-9f7b-f0b730140fa7",
+      "pos": "unspecified",
+      "german": "welcher",
+      "english": "which / which one",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "df7222a7-70e7-43b5-b8ce-29e0f84402d1",
+      "pos": "unspecified",
+      "german": "zurück",
+      "english": "back / backward",
+      "topics": [
+        "conversation"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "c9e54b63-3737-4ed3-a0f7-db67a0b42fa8",
+      "pos": "unspecified",
+      "german": "endlich",
+      "english": "finally / at last",
+      "topics": [
+        "week-30"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "e429daa7-80a8-4d1e-9eba-86ce62a1e7d6",
+      "pos": "unspecified",
+      "german": "schwierig",
+      "english": "difficult / hard",
+      "topics": [
+        "week-30"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "caf1433a-f69c-4e5f-9bf7-ce0a5e0f95f5",
+      "pos": "unspecified",
+      "german": "genug",
+      "english": "enough",
+      "topics": [
+        "week-30"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "c9850fe7-7a4b-4711-aca3-5b6bc42de6b8",
+      "pos": "unspecified",
+      "german": "niemals",
+      "english": "never ever",
+      "topics": [
+        "week-30"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "9ada1d02-ed3c-4426-8874-a51f7b6f2c42",
+      "pos": "unspecified",
+      "german": "bereits",
+      "english": "already",
+      "topics": [
+        "week-31"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "550f0711-a2cd-4dc1-b893-7320761827f2",
+      "pos": "unspecified",
+      "german": "klar",
+      "english": "clear / obvious",
+      "topics": [
+        "week-31"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "570d5680-d116-416f-897b-fab30799cec7",
+      "pos": "unspecified",
+      "german": "vorsichtig",
+      "english": "careful / carefully",
+      "topics": [
+        "week-31"
+      ],
+      "reason": "no confident rule"
+    },
+    {
+      "id": "81911969-f25c-49f2-b0eb-0b290f49cdf5",
+      "pos": "unspecified",
+      "german": "trotzdem",
+      "english": "nevertheless / anyway / despite it",
+      "topics": [
+        "week-31"
+      ],
+      "reason": "no confident rule"
+    }
+  ]
+}

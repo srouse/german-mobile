@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-11-27T23:47:48.314Z",
+  "bounds": {
+    "minLinks": 12,
+    "maxLinks": 16,
+    "minGrammarFoci": 5
+  },
+  "totals": {
+    "targetEntries": 504,
+    "sentences": 8064,
+    "underCovered": 0,
+    "overCovered": 0,
+    "missingCoreFoci": 0,
+    "lowVariety": 0
+  },
+  "byPos": {
+    "noun": {
+      "ok": 331,
+      "under": 0,
+      "over": 0
+    },
+    "verb": {
+      "ok": 173,
+      "under": 0,
+      "over": 0
+    }
+  },
+  "underCovered": [],
+  "overCovered": [],
+  "missingCoreFoci": [],
+  "lowVariety": []
+}

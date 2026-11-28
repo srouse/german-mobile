@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$ROOT"
+
+DERIVED="${DERIVED_DATA_PATH:-/tmp/GermanAppV2-DerivedData}"
+APP="$DERIVED/Build/Products/Debug/GermanAppV2.app"
+
+echo "Building for Mac..."
+xcodebuild -project GermanAppV2.xcodeproj -scheme GermanAppV2 \
+  -destination "platform=macOS" \
+  -configuration Debug \
+  -derivedDataPath "$DERIVED" \
+  -allowProvisioningUpdates \
+  build
+
+echo "Launching..."
+open "$APP"
+
+echo "Done."
