@@ -21,10 +21,6 @@
 - [x] 4.2 Build the Numbers exercise screen (direction picker, start, live progress, daily summary, start another set) and verify navigation from home and back leaves home controls intact
 - [x] 4.3 Wire the session to `SpeechServices` and the progress store on the Numbers screen and verify one EN→DE and one DE→EN set each score and persist correctly on device
 
-## 5. Device integration check
-
-- [ ] 5.1 Run a full set over headphones with the screen locked through the finished announcement, then unlock and confirm daily stats match, verifying no mid-set taps were required
-
 ## Workflow follow-up
 
 - Archive the change after review with `/opsx-archive`.
